@@ -1,0 +1,24 @@
+# Salvador Santolucito
+
+> Salvador Santolucito builds AI automations and outbound systems for businesses. He is the founder of SS Growth Automation and Growth Base AI, and fractional CTO at DFY Meetings. Based in Austin, Texas. In business since 2023.
+
+## Companies
+- [SS Growth Automation](https://www.ssgrowthautomation.com/): AI automation and consulting. Automated workflows, custom AI tools and integrations across sales, operations, support and finance. Fixed price, client owns everything.
+- [Growth Base AI](https://www.growthbaseai.com/): Outbound for workplace providers (security, office furniture, AV, office moving, corporate events). Finds companies that are moving, hiring or opening new offices and books meetings with them.
+- DFY Meetings (fractional CTO): internal tools and client systems for a cold email agency.
+
+## Selected work
+- [Own outbound engine](https://www.ssgrowthautomation.com/our-work/our-outbound-engine): lead finding, AI scoring, personalized emails and a researched landing page for every interested reply.
+- [CRE sales pipeline](https://www.ssgrowthautomation.com/our-work/cre-sales-pipeline): Pipedrive + Smartlead pipeline for a commercial real estate finance team.
+- [NMS Screening & Compliance](https://www.ssgrowthautomation.com/our-work/nms-screening): a custom landing page for every lead.
+- [Talentless AI](https://www.ssgrowthautomation.com/our-work/talentless-ai): n8n workflow that turns one video into translated, captioned posts.
+- [SOC 2 lead finder](https://www.ssgrowthautomation.com/our-work/soc2-lead-finder): weekly list of funded startups that need SOC 2.
+- [DFY Meetings](https://www.ssgrowthautomation.com/our-work/dfy-meetings): proposal writer, handwritten-card skill and gift research.
+- [Break The Limits](https://www.ssgrowthautomation.com/our-work/break-the-limits): custom AI personal assistant.
+
+## Links
+- [Book a call](https://calendly.com/salvador-ai/new-meeting)
+- Email: salvador@ssgrowthautomation.com
+- [LinkedIn](https://www.linkedin.com/in/salvadorsantolucito/)
+- [YouTube](https://www.youtube.com/@Salvador_Santolucito)
+- [Blog](https://www.ssgrowthautomation.com/blog)
