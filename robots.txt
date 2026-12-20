@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://salvadorsantolucito.com/sitemap.xml
+Sitemap: https://www.salvadorsantolucito.com/sitemap.xml
